@@ -6,7 +6,6 @@
 - ⚡ Fun fact: Find me on other websites with a username starting with Dynamic or Quantum
 - Visit <a href="https://dynamicwhitehat.github.io">My Page!</a>
 
-[![DynamicWhiteHat's GitHub stats](https://github-readme-stats.vercel.app/api?username=dynamicwhitehat)](https://github.com/dynamicwhitehat/github-readme-stats)
 
 <!---
 DynamicWhiteHat/DynamicWhiteHat is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
