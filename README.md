@@ -38,8 +38,8 @@
 ## Tools I use:
 | Area | Tools |
 |---|---|
-| **Software** | C++, Java, Python, Swift, JavaScript, HTML + CSS |
-| **Hardware** | ESP32, Arduino, Raspberry Pi, fully custom PCBs, CAD |
+| **Software** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) |
+| **Hardware** | ![ESP32](https://img.shields.io/badge/MCU-ESP32-E7352C?style=flat-square&logo=espressif) ![Arduino](https://img.shields.io/badge/MCU-Arduino-00878F?style=flat-square&logo=arduino) ![Raspberry Pi](https://img.shields.io/badge/SBC-Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi) ![KiCad](https://img.shields.io/badge/PCB-KiCad-314CB0?style=flat-square&logo=kicad) ![Fusion 360](https://img.shields.io/badge/CAD-Fusion%20360-orange?style=flat-square&logo=autodesk) |
 
 <!---
 DynamicWhiteHat/DynamicWhiteHat is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
