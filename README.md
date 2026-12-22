@@ -5,7 +5,7 @@
 <h1 align="center">Hey, I'm Aahil Syed! 👋</h1>
 
 <p align="center">
-  Full-stack developer who loves finding new approaches to existing solutions.<br>
+  I'm a full-stack developer who loves finding new approaches to existing solutions.<br>
   My passion lies in combining hardware and software to work seamlessly.<br>
   Check out some of my projects below!
 </p>
